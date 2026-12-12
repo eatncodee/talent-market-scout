@@ -109,6 +109,13 @@ class GraphTests(unittest.TestCase):
         self.assertEqual(finding.count, 7)
         self.assertEqual(brief.sources["6"].annual_midpoint, 100000)
 
+    def test_single_employer_pay_is_reported_without_recommending_a_market_band(self):
+        self.pages = [[posting(i).model_copy(update={"company": "One recruiter"}) for i in range(30)]]
+        brief = self.run_request()["brief"]
+        self.assertTrue(any("Median annual pay" in insight.finding for insight in brief.insights))
+        self.assertIsNone(brief.annual_salary_band)
+        self.assertTrue(any("two named employers" in note for note in brief.run_notes))
+
     def test_vague_answers_stop_before_fetch(self):
         self.run_request("Engineer, Texas")
         for _ in range(2):
@@ -168,6 +175,12 @@ class ProviderTests(unittest.TestCase):
                                ("USD 2000", None), ("Pay competitive", None)]:
             with self.subTest(text=text):
                 self.assertEqual(annual_pay(posting(1, text), "us", "USD"), expected)
+
+    def test_public_source_url_excludes_provider_tracking(self):
+        job = Posting(id="7", title="Analyst", url=(
+            "https://example.org/details/7?ref=job&utm_source=client&utm_medium=api&app_key=private"
+        ))
+        self.assertEqual(job.url, "https://example.org/details/7?ref=job")
 
     def test_page_drops_broken_rows_and_predicted_pay(self):
         row = dict(id="101", title="Analyst", redirect_url="https://example.org/101",

@@ -1,0 +1,748 @@
+{
+  "summary": "The search for Civil Engineer in Texas found 48 relevant ads across 24 named employers. Comparable annual pay was available for 6 of 48.",
+  "insights": [
+    {
+      "finding": "48 relevant ads in the retrieved sample.",
+      "confidence": "High",
+      "posting_ids": [
+        "5980667288",
+        "5990799843",
+        "5990797242",
+        "5990800745",
+        "5976868007",
+        "5981092471",
+        "5998544912",
+        "5984360825",
+        "5968853720",
+        "5985997211",
+        "5970341762",
+        "5970341733",
+        "5970341744",
+        "5970341905",
+        "5985782653",
+        "5970341775",
+        "5970341857",
+        "5970341841",
+        "5970342027",
+        "5968544118",
+        "5989626952",
+        "5975881343",
+        "5970090066",
+        "5995865911",
+        "5966061511",
+        "5969216050",
+        "5966061506",
+        "5986337284",
+        "5974847956",
+        "5997119872",
+        "5969216045",
+        "5966061498",
+        "5966733832",
+        "5967067581",
+        "5974711417",
+        "5965555120",
+        "5998000706",
+        "5999502489",
+        "5975254325",
+        "5963039520",
+        "5979036881",
+        "5996258594",
+        "5984911632",
+        "5995535733",
+        "5971129911",
+        "5996258588",
+        "5999357518",
+        "5999322905"
+      ],
+      "count": 48
+    },
+    {
+      "finding": "10 ads posted in the past seven days among 48 dated ads.",
+      "confidence": "Medium",
+      "posting_ids": [
+        "5998544912",
+        "5995865911",
+        "5997119872",
+        "5998000706",
+        "5999502489",
+        "5996258594",
+        "5995535733",
+        "5996258588",
+        "5999357518",
+        "5999322905"
+      ],
+      "count": 10
+    },
+    {
+      "finding": "Gpac advertised 8 of 48 roles.",
+      "confidence": "Medium",
+      "posting_ids": [
+        "5970341762",
+        "5970341733",
+        "5970341744",
+        "5970341905",
+        "5970341775",
+        "5970341857",
+        "5970341841",
+        "5970342027"
+      ],
+      "count": 8
+    },
+    {
+      "finding": "Jobot advertised 6 of 48 roles.",
+      "confidence": "Medium",
+      "posting_ids": [
+        "5990799843",
+        "5990797242",
+        "5990800745",
+        "5976868007",
+        "5984360825",
+        "5968853720"
+      ],
+      "count": 6
+    },
+    {
+      "finding": "Quanta Services advertised 5 of 48 roles.",
+      "confidence": "Medium",
+      "posting_ids": [
+        "5966061511",
+        "5969216050",
+        "5966061506",
+        "5969216045",
+        "5966061498"
+      ],
+      "count": 5
+    },
+    {
+      "finding": "civil engineering design appeared in 3 of 48 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5963039520",
+        "5984911632",
+        "5996258588"
+      ],
+      "count": 3
+    },
+    {
+      "finding": "AutoCAD Civil 3D appeared in 2 of 48 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5998544912",
+        "5999502489"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "PE appeared in 2 of 48 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5976868007",
+        "5985997211"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "structural design appeared in 2 of 48 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5999357518",
+        "5999322905"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "ACI appeared in 1 of 48 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5997119872"
+      ],
+      "count": 1
+    },
+    {
+      "finding": "22 of 48 ads disclosed pay (46%).",
+      "confidence": "High",
+      "posting_ids": [
+        "5980667288",
+        "5990799843",
+        "5990797242",
+        "5990800745",
+        "5976868007",
+        "5984360825",
+        "5968853720",
+        "5985997211",
+        "5970341762",
+        "5970341733",
+        "5970341744",
+        "5970341905",
+        "5970341775",
+        "5970341857",
+        "5970341841",
+        "5970342027",
+        "5968544118",
+        "5975881343",
+        "5970090066",
+        "5974711417",
+        "5999502489",
+        "5971129911"
+      ],
+      "count": 22
+    },
+    {
+      "finding": "Median annual pay midpoint was USD 120,000 (comparable postings: 6). Middle 50%: 107,500 to 125,000.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5990799843",
+        "5990797242",
+        "5990800745",
+        "5976868007",
+        "5984360825",
+        "5968853720"
+      ],
+      "count": 6
+    }
+  ],
+  "suggested_title": "Civil Engineer",
+  "annual_salary_band": null,
+  "currency": "USD",
+  "top_skills": [
+    "civil engineering design",
+    "AutoCAD Civil 3D",
+    "PE",
+    "structural design",
+    "ACI"
+  ],
+  "outlook": "Competitive",
+  "outlook_reason": "24 observed employers and 10 recent ads indicate competing demand.",
+  "run_notes": [
+    "Search 1 returned 50 rows. 50 new, 0 duplicate IDs, 0 unusable.",
+    "Original request: Engineer, Texas",
+    "As of 2026-12-12. Analysed 48 relevant ads from 50 unique listings.",
+    "Volume counts unique Adzuna IDs. Different IDs may describe the same vacancy.",
+    "Skills and explicit pay are read from titles and listing snippets.",
+    "Annualisation assumes 40 hours a week for 52 weeks, or 12 months. No currency conversion.",
+    "Searched Civil Engineer in Texas (us), preceding 30 days.",
+    "Salary recommendation withheld. Comparable pay needs evidence from at least two named employers.",
+    "Outlook uses employer demand as a proxy. Applicant supply and time to hire are unobserved."
+  ],
+  "clarifications": [
+    {
+      "questions": [
+        "Could you please specify the engineering discipline (e.g., Software, Civil, Mechanical) you are interested in?"
+      ],
+      "answer": "Civil engineer roles across Texas, statewide. Include all seniority levels."
+    }
+  ],
+  "sources": {
+    "5980667288": {
+      "url": "https://www.adzuna.com/land/ad/5980667288?se=YKe9AAr28RGFFajqpMGljw&v=CACDAF2FA54D21D607D3452C85875C2404051A5D",
+      "title": "Civil Engineer",
+      "employer": "Cherokee Federal",
+      "posted": "2026-11-27",
+      "skills": [
+        "CADD",
+        "GIS",
+        "BIM"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5990799843": {
+      "url": "https://www.adzuna.com/land/ad/5990799843?se=YKe9AAr28RGFFajqpMGljw&v=8BC74EA8474CADD3728D33B178278D222DF06C25",
+      "title": "Civil Engineer",
+      "employer": "Jobot",
+      "posted": "2026-12-05",
+      "skills": [],
+      "pay_excerpt": "$90,000 - $160,000 per year",
+      "annual_midpoint": 125000.0,
+      "provider_marks_disclosed_pay": true
+    },
+    "5990797242": {
+      "url": "https://www.adzuna.com/land/ad/5990797242?se=YKe9AAr28RGFFajqpMGljw&v=7B18F3BE039507F530609FAF3F0C311F3B26B700",
+      "title": "Civil Engineer",
+      "employer": "Jobot",
+      "posted": "2026-12-05",
+      "skills": [],
+      "pay_excerpt": "$90,000 - $160,000 per year",
+      "annual_midpoint": 125000.0,
+      "provider_marks_disclosed_pay": true
+    },
+    "5990800745": {
+      "url": "https://www.adzuna.com/land/ad/5990800745?se=YKe9AAr28RGFFajqpMGljw&v=3724DC63AAAA90EA8D86F4B4803621B6DFC735CD",
+      "title": "Civil Engineer",
+      "employer": "Jobot",
+      "posted": "2026-12-05",
+      "skills": [],
+      "pay_excerpt": "$90,000 - $160,000 per year",
+      "annual_midpoint": 125000.0,
+      "provider_marks_disclosed_pay": true
+    },
+    "5976868007": {
+      "url": "https://www.adzuna.com/land/ad/5976868007?se=YKe9AAr28RGFFajqpMGljw&v=B331AAA0F01068957CF356E522AA98F46E551CDA",
+      "title": "Civil Engineer",
+      "employer": "Jobot",
+      "posted": "2026-11-24",
+      "skills": [
+        "PE"
+      ],
+      "pay_excerpt": "$90,000 - $105,000 per year",
+      "annual_midpoint": 97500.0,
+      "provider_marks_disclosed_pay": true
+    },
+    "5981092471": {
+      "url": "https://www.adzuna.com/land/ad/5981092471?se=YKe9AAr28RGFFajqpMGljw&v=EDE4114C0B624119D4776C47D8AFD8DEE4546FAC",
+      "title": "Civil Engineer",
+      "employer": "Cherokee Federal",
+      "posted": "2026-11-27",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5998544912": {
+      "url": "https://www.adzuna.com/land/ad/5998544912?se=YKe9AAr28RGFFajqpMGljw&v=89E25E9CA0B798A9B1327709C6F246D780CCCD70",
+      "title": "Sr. Civil Engineer",
+      "employer": "Apex Systems",
+      "posted": "2026-12-10",
+      "skills": [
+        "AutoCAD Civil 3D"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5984360825": {
+      "url": "https://www.adzuna.com/land/ad/5984360825?se=YKe9AAr28RGFFajqpMGljw&v=61D8B215A930405359ACC64EB2541EEE5BBE8D78",
+      "title": "Civil Project Engineer",
+      "employer": "Jobot",
+      "posted": "2026-12-01",
+      "skills": [],
+      "pay_excerpt": "$80,000 - $150,000 per year",
+      "annual_midpoint": 115000.0,
+      "provider_marks_disclosed_pay": true
+    },
+    "5968853720": {
+      "url": "https://www.adzuna.com/land/ad/5968853720?se=YKe9AAr28RGFFajqpMGljw&v=8082649A9A6043ABDC1F556A44ECC69AB4824F60",
+      "title": "Civil Project Engineer",
+      "employer": "Jobot",
+      "posted": "2026-11-17",
+      "skills": [],
+      "pay_excerpt": "$80,000 - $130,000 per year",
+      "annual_midpoint": 105000.0,
+      "provider_marks_disclosed_pay": true
+    },
+    "5985997211": {
+      "url": "https://www.adzuna.com/details/5985997211",
+      "title": "Civil Engineer",
+      "employer": "Liberty Personnel Services, Inc",
+      "posted": "2026-12-02",
+      "skills": [
+        "PE"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970341762": {
+      "url": "https://www.adzuna.com/details/5970341762",
+      "title": "Civil Engineer",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970341733": {
+      "url": "https://www.adzuna.com/details/5970341733",
+      "title": "Civil Engineer",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970341744": {
+      "url": "https://www.adzuna.com/details/5970341744",
+      "title": "Civil Engineer",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970341905": {
+      "url": "https://www.adzuna.com/details/5970341905",
+      "title": "Civil Engineer",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5985782653": {
+      "url": "https://www.adzuna.com/details/5985782653",
+      "title": "Civil Engineer",
+      "employer": "TerraFirma",
+      "posted": "2026-12-02",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5970341775": {
+      "url": "https://www.adzuna.com/details/5970341775",
+      "title": "Civil Engineer - Transportation",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970341857": {
+      "url": "https://www.adzuna.com/details/5970341857",
+      "title": "Civil Engineer - Transportation",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970341841": {
+      "url": "https://www.adzuna.com/details/5970341841",
+      "title": "Civil Engineer - Transportation",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970342027": {
+      "url": "https://www.adzuna.com/details/5970342027",
+      "title": "Civil Engineer - Transportation",
+      "employer": "Gpac",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5968544118": {
+      "url": "https://www.adzuna.com/details/5968544118",
+      "title": "Senior Civil Engineer",
+      "employer": "LVI Associates",
+      "posted": "2026-11-16",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5989626952": {
+      "url": "https://www.adzuna.com/details/5989626952",
+      "title": "Civil Engineer PE",
+      "employer": "Global Force USA",
+      "posted": "2026-12-04",
+      "skills": [
+        "CAD",
+        "excel"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5975881343": {
+      "url": "https://www.adzuna.com/details/5975881343",
+      "title": "Civil Engineer - Drainage",
+      "employer": "City of McKinney",
+      "posted": "2026-11-23",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5970090066": {
+      "url": "https://www.adzuna.com/details/5970090066",
+      "title": "Civil Engineer - CIP",
+      "employer": "City of McKinney",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": "$90681.53 - $131,491.30/Annually",
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5995865911": {
+      "url": "https://www.adzuna.com/details/5995865911",
+      "title": "Civil Engineer II",
+      "employer": "Rrc Power And Energy",
+      "posted": "2026-12-09",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5966061511": {
+      "url": "https://www.adzuna.com/details/5966061511",
+      "title": "Civil Engineer, Prin",
+      "employer": "Quanta Services",
+      "posted": "2026-11-14",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5969216050": {
+      "url": "https://www.adzuna.com/details/5969216050",
+      "title": "Civil Engineer, Sr",
+      "employer": "Quanta Services",
+      "posted": "2026-11-17",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5966061506": {
+      "url": "https://www.adzuna.com/details/5966061506",
+      "title": "Civil Engineer IV",
+      "employer": "Quanta Services",
+      "posted": "2026-11-14",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5986337284": {
+      "url": "https://www.adzuna.com/details/5986337284",
+      "title": "Senior Civil Engineer",
+      "employer": "TerraFirma",
+      "posted": "2026-12-02",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5974847956": {
+      "url": "https://www.adzuna.com/details/5974847956",
+      "title": "Site Civil Engineer",
+      "employer": "Taleo Social Sourcing",
+      "posted": "2026-11-22",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5997119872": {
+      "url": "https://www.adzuna.com/details/5997119872",
+      "title": "Civil Engineer (PE)",
+      "employer": "System One",
+      "posted": "2026-12-10",
+      "skills": [
+        "ASCE",
+        "ACI",
+        "ASTM"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5969216045": {
+      "url": "https://www.adzuna.com/details/5969216045",
+      "title": "Civil Engineer III",
+      "employer": "Quanta Services",
+      "posted": "2026-11-17",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5966061498": {
+      "url": "https://www.adzuna.com/details/5966061498",
+      "title": "Civil Engineer I",
+      "employer": "Quanta Services",
+      "posted": "2026-11-14",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5966733832": {
+      "url": "https://www.adzuna.com/details/5966733832",
+      "title": "Senior Civil Engineer",
+      "employer": "Taleo Social Sourcing",
+      "posted": "2026-11-15",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5967067581": {
+      "url": "https://www.adzuna.com/details/5967067581",
+      "title": "Project Civil Engineer",
+      "employer": "Langan Engineering and Environmental Services",
+      "posted": "2026-11-15",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5974711417": {
+      "url": "https://www.adzuna.com/details/5974711417",
+      "title": "Senior Civil Engineer",
+      "employer": "Arup",
+      "posted": "2026-11-22",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5965555120": {
+      "url": "https://www.adzuna.com/details/5965555120",
+      "title": "Sr. Civil Engineer",
+      "employer": "Repsol",
+      "posted": "2026-11-14",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5998000706": {
+      "url": "https://www.adzuna.com/details/5998000706",
+      "title": "Civil Engineering - EIT",
+      "employer": "Huitt-Zollars",
+      "posted": "2026-12-10",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5999502489": {
+      "url": "https://www.adzuna.com/details/5999502489",
+      "title": "Civil Engineer in Training",
+      "employer": "Wilson & Company",
+      "posted": "2026-12-11",
+      "skills": [
+        "AutoCAD Civil 3D"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5975254325": {
+      "url": "https://www.adzuna.com/details/5975254325",
+      "title": "Civil Engineer - Federal",
+      "employer": "Jacobs",
+      "posted": "2026-11-22",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5963039520": {
+      "url": "https://www.adzuna.com/details/5963039520",
+      "title": "Civil Engineering Designer",
+      "employer": "ESP Associates",
+      "posted": "2026-11-12",
+      "skills": [
+        "civil engineering design"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5979036881": {
+      "url": "https://www.adzuna.com/details/5979036881",
+      "title": "Sr. Civil Engineer",
+      "employer": "Bechtel",
+      "posted": "2026-11-25",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5996258594": {
+      "url": "https://www.adzuna.com/details/5996258594",
+      "title": "Civil Engineer - Roadway",
+      "employer": "Kimley-Horn",
+      "posted": "2026-12-09",
+      "skills": [
+        "roadway designs"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5984911632": {
+      "url": "https://www.adzuna.com/details/5984911632",
+      "title": "Civil Engineering Intern",
+      "employer": "Kimley-Horn",
+      "posted": "2026-12-01",
+      "skills": [
+        "civil engineering design"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5995535733": {
+      "url": "https://www.adzuna.com/details/5995535733",
+      "title": "Civil Engineer I",
+      "employer": "RRC Power and Energy",
+      "posted": "2026-12-09",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5971129911": {
+      "url": "https://www.adzuna.com/details/5971129911",
+      "title": "Project Civil Engineer",
+      "employer": "Arcadis",
+      "posted": "2026-11-19",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5996258588": {
+      "url": "https://www.adzuna.com/details/5996258588",
+      "title": "Civil Engineering Analyst",
+      "employer": "Kimley-Horn",
+      "posted": "2026-12-09",
+      "skills": [
+        "civil engineering design"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5999357518": {
+      "url": "https://www.adzuna.com/details/5999357518",
+      "title": "Structural/Civil Engineer",
+      "employer": "Cephas Consultancy Services Private Limited",
+      "posted": "2026-12-11",
+      "skills": [
+        "structural design"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5999322905": {
+      "url": "https://www.adzuna.com/details/5999322905",
+      "title": "Structural/Civil Engineer",
+      "employer": "Cephas Consultancy Services Private Limited",
+      "posted": "2026-12-11",
+      "skills": [
+        "structural design"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    }
+  }
+}

@@ -2,7 +2,7 @@ import json
 import os
 from datetime import datetime
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import urlopen
 
 from langchain.tools import tool
@@ -23,11 +23,14 @@ class Posting(BaseModel):
     snippet: str = ""
     has_advertised_pay: bool = False
 
-
     @field_validator("url")
     @classmethod
     def source_url(cls, value: str) -> str:
-        return str(HttpUrl(value))
+        url = urlsplit(str(HttpUrl(value)))
+        # Adzuna places the application ID in utm_source on its listing links.
+        query = [(k, v) for k, v in parse_qsl(url.query, keep_blank_values=True)
+                 if not k.lower().startswith("utm_") and k.lower() not in {"app_id", "app_key"}]
+        return urlunsplit(url._replace(query=urlencode(query)))
 
 
 class Page(BaseModel):

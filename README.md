@@ -14,11 +14,13 @@ cp -n .env.example .env
 Set the three credentials in `.env`. The default model is `gemini-3.1-flash-lite`. Commands below read that file for the lifetime of the process.
 
 ```sh
-uv run --env-file .env python -m scout "Data Analyst, Bengaluru, India" --out samples/clear
-uv run --env-file .env python -m scout "Engineer, Texas" --out samples/ambiguous
+uv run --env-file .env python -m scout "Data Analyst, Bengaluru, India"
+uv run --env-file .env python -m scout "Engineer, Texas"
 ```
 
-For the second example, answer with the discipline and geographic scope you want to study. Omit `--out` to create a fresh directory under `runs/`. The CLI prints the brief and writes `brief.md` and `brief.json`. Choose a new output directory for each run.
+For the second example, answer with the discipline and geographic scope you want to study. Each run gets a fresh directory under `runs/`. The CLI prints the brief and writes `brief.md` and `brief.json`. Choose a new output directory for each run.
+
+The repository includes live samples for [Data Analyst, Bengaluru](samples/clear/brief.md) and [Engineer, Texas](samples/ambiguous/brief.md).
 
 ## Reading a brief
 
@@ -26,7 +28,7 @@ The reported volume is the number of relevant, distinct Adzuna IDs in the retrie
 
 The target is 30 relevant postings. Each search reads one page of up to 50 results. A thin sample triggers up to two more searches for the same market. A failed first fetch exits with an error. A later failed fetch produces a partial brief from the available evidence. Isolated malformed listings are counted and skipped.
 
-**Salary.** A provider-identified advertised salary counts toward disclosure. A comparable salary also needs an identifiable amount, currency and period in the listing text. Python takes the midpoint of each eligible range, then computes the median and inclusive quartiles over all midpoints. Hourly figures use 2,080 hours per year. Monthly figures use 12 months. Five comparable postings are required for a proposed salary band. Unsupported formats and currencies reduce coverage.
+**Salary.** A provider-identified advertised salary counts toward disclosure. A comparable salary also needs an identifiable amount, currency and period in the listing text. Python takes the midpoint of each eligible range, then computes the median and inclusive quartiles over all midpoints. Hourly figures use 2,080 hours per year. Monthly figures use 12 months. Five comparable postings spanning at least two named employers are required for a proposed salary band. Unsupported formats and currencies reduce coverage.
 
 **Confidence.** High requires 20 supporting ads, medium requires five. For the pay comparison, at least 50% or 20% of the sample must also have comparable pay, respectively. For recency, the coverage check uses dated ads. Lower support or coverage earns low confidence. These are reporting thresholds for the observed sample.
 

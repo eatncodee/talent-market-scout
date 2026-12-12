@@ -56,6 +56,16 @@ def insight(finding, ids, coverage=1.0):
     return Insight(finding=finding, confidence=confidence, posting_ids=list(ids))
 
 
+def salary_caveat(sources):
+    comparable = [source for source in sources.values() if source.annual_midpoint is not None]
+    if len(comparable) < 5:
+        return "Salary recommendation withheld. Fewer than five comparable pay observations."
+    employers = {source.employer.strip().casefold() for source in comparable if source.employer.strip()}
+    if len(employers) < 2:
+        return "Salary recommendation withheld. Comparable pay needs evidence from at least two named employers."
+    return None
+
+
 def make_brief(state: State, target: int) -> MarketBrief:
     market = state["intake"]
     jobs = {k: state["postings"][k] for k, r in state["readings"].items() if r.relevant}
@@ -108,18 +118,19 @@ def make_brief(state: State, target: int) -> MarketBrief:
     share = f"{len(disclosed) / n:.0%}" if n else "undefined"
     insights.append(insight(f"{len(disclosed)} of {n} ads disclosed pay ({share}).", disclosed))
     band = None
+    caveat = salary_caveat(sources)
     if pay:
         values = list(pay.values())
         mid = round(median(values))
-        finding = f"Median annual pay midpoint was {market.currency} {mid:,} across {len(pay)} comparable ads."
+        finding = f"Median annual pay midpoint was {market.currency} {mid:,} (comparable postings: {len(pay)})."
         if len(values) >= 2:
             q1, _, q3 = quantiles(values, n=4, method="inclusive")
             finding += f" Middle 50%: {round(q1):,} to {round(q3):,}."
-            if len(values) >= 5:
+            if caveat is None:
                 band = (round(q1), round(q3))
         insights.append(insight(finding, pay, len(pay) / max(n, 1)))
-    if not band:
-        notes.append("Salary recommendation withheld. Fewer than five comparable pay observations.")
+    if caveat:
+        notes.append(caveat)
     if n < 5 or len(employers) < 2:
         outlook, reason = "Competitive", "Provisional planning assumption. Too little independent evidence to rate competition."
     elif len(employers) >= 10 and len(recent) >= 15:
@@ -130,7 +141,7 @@ def make_brief(state: State, target: int) -> MarketBrief:
         outlook, reason = "Favourable", "Few competing employers and little recent advertising in this sample."
     notes.append("Outlook uses employer demand as a proxy. Applicant supply and time to hire are unobserved.")
     summary = (f"The search for {market.role} in {market.location} found {n} relevant ads "
-               f"across {len(employers)} named employers. {len(pay)} ads supported an annual pay comparison.")
+               f"across {len(employers)} named employers. Comparable annual pay was available for {len(pay)} of {n}.")
     return MarketBrief(summary=summary, insights=insights, suggested_title=market.role,
                        annual_salary_band=band, currency=market.currency, top_skills=ordered,
                        outlook=outlook, outlook_reason=reason, run_notes=notes,
@@ -140,7 +151,7 @@ def make_brief(state: State, target: int) -> MarketBrief:
 def markdown(brief: MarketBrief) -> str:
     lines = ["# Talent market brief", "", brief.summary, "", "## Findings", ""]
     for item in brief.insights:
-        lines.append(f"- {item.finding} **{item.confidence}** · {item.count} supporting ads")
+        lines.append(f"- {item.finding} **{item.confidence}** · supporting ads: {item.count}")
     band = brief.annual_salary_band
     pay = f"{brief.currency} {band[0]:,}–{band[1]:,} annually" if band else "insufficient comparable pay"
     lines += ["", "## Recommendations", "", f"- Suggested title: {brief.suggested_title}",

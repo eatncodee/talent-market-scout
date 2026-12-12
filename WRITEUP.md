@@ -20,4 +20,6 @@ Gemini resolves the request, selects arguments for a bound LangChain jobs tool, 
 
 A truncated ad can omit a mandatory skill or the period for a salary. That reduces coverage and can favour employers that write detailed listings. Recruiters can repost one vacancy under multiple IDs. The outlook estimates competition from recent ads and employer breadth. A high posting count alone cannot establish that candidates are scarce.
 
+In the Texas run, six postings had comparable pay and every one came from Jobot. Computing their middle 50% is valid as a description of those ads. Recommending it as a statewide salary band would give one advertiser too much weight. The brief therefore requires two named employers before recommending a band.
+
 With more time, the first addition would be an evaluation set of roles reviewed by a recruiter. Comparing relevance decisions, missed salary disclosures, and outlook labels against those judgments would show which heuristic actually merits changing.

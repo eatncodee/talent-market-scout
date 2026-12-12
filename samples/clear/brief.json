@@ -1,0 +1,737 @@
+{
+  "summary": "The search for Data Analyst in Bengaluru, India found 42 relevant ads across 37 named employers. Comparable annual pay was available for 1 of 42.",
+  "insights": [
+    {
+      "finding": "42 relevant ads in the retrieved sample.",
+      "confidence": "High",
+      "posting_ids": [
+        "5983734064",
+        "5989783492",
+        "5972370915",
+        "5982300432",
+        "5982438950",
+        "6000805227",
+        "5972408749",
+        "5996767200",
+        "5987233012",
+        "5988869393",
+        "5996252513",
+        "5997996462",
+        "5991319463",
+        "5986177203",
+        "5970531286",
+        "5994548741",
+        "5973111570",
+        "5990723811",
+        "5987462482",
+        "5964494066",
+        "5983333533",
+        "6000805333",
+        "5975254354",
+        "5963084588",
+        "5964782207",
+        "5963463980",
+        "5988869388",
+        "5993508417",
+        "5967974292",
+        "5996926719",
+        "5993596793",
+        "5972595057",
+        "5970562569",
+        "5987835937",
+        "5986479610",
+        "5989786317",
+        "5993356835",
+        "5996255177",
+        "5988271203",
+        "5984919007",
+        "5985833675",
+        "5965395340"
+      ],
+      "count": 42
+    },
+    {
+      "finding": "11 ads posted in the past seven days among 42 dated ads.",
+      "confidence": "Medium",
+      "posting_ids": [
+        "6000805227",
+        "5996767200",
+        "5996252513",
+        "5997996462",
+        "5994548741",
+        "6000805333",
+        "5993508417",
+        "5996926719",
+        "5993596793",
+        "5993356835",
+        "5996255177"
+      ],
+      "count": 11
+    },
+    {
+      "finding": "Eurofins GSC IT DC advertised 2 of 42 roles.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5988869393",
+        "5988869388"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "Euromonitor advertised 2 of 42 roles.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5986177203",
+        "5993356835"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "HyrHub advertised 2 of 42 roles.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5964494066",
+        "5963084588"
+      ],
+      "count": 2
+    },
+    {
+      "finding": "Data Analytics appeared in 5 of 42 ads.",
+      "confidence": "Medium",
+      "posting_ids": [
+        "6000805227",
+        "5988869393",
+        "5986177203",
+        "5988869388",
+        "5993356835"
+      ],
+      "count": 5
+    },
+    {
+      "finding": "analytics appeared in 4 of 42 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5996767200",
+        "5987835937",
+        "5989786317",
+        "5996255177"
+      ],
+      "count": 4
+    },
+    {
+      "finding": "Business Intelligence appeared in 4 of 42 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5982300432",
+        "5982438950",
+        "5988869393",
+        "5988869388"
+      ],
+      "count": 4
+    },
+    {
+      "finding": "SQL appeared in 4 of 42 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5983734064",
+        "6000805227",
+        "5996767200",
+        "5993596793"
+      ],
+      "count": 4
+    },
+    {
+      "finding": "AI appeared in 3 of 42 ads.",
+      "confidence": "Low",
+      "posting_ids": [
+        "5988869393",
+        "5988869388",
+        "5965395340"
+      ],
+      "count": 3
+    },
+    {
+      "finding": "7 of 42 ads disclosed pay (17%).",
+      "confidence": "Medium",
+      "posting_ids": [
+        "5987233012",
+        "5997996462",
+        "5964494066",
+        "5963084588",
+        "5967974292",
+        "5993596793",
+        "5989786317"
+      ],
+      "count": 7
+    },
+    {
+      "finding": "Median annual pay midpoint was INR 1,500,000 (comparable postings: 1).",
+      "confidence": "Low",
+      "posting_ids": [
+        "5989786317"
+      ],
+      "count": 1
+    }
+  ],
+  "suggested_title": "Data Analyst",
+  "annual_salary_band": null,
+  "currency": "INR",
+  "top_skills": [
+    "Data Analytics",
+    "analytics",
+    "Business Intelligence",
+    "SQL",
+    "AI"
+  ],
+  "outlook": "Competitive",
+  "outlook_reason": "37 observed employers and 11 recent ads indicate competing demand.",
+  "run_notes": [
+    "Search 1 returned 50 rows. 50 new, 0 duplicate IDs, 0 unusable.",
+    "Original request: Data Analyst, Bengaluru, India",
+    "As of 2026-12-12. Analysed 42 relevant ads from 50 unique listings.",
+    "Volume counts unique Adzuna IDs. Different IDs may describe the same vacancy.",
+    "Skills and explicit pay are read from titles and listing snippets.",
+    "Annualisation assumes 40 hours a week for 52 weeks, or 12 months. No currency conversion.",
+    "Searched Data Analyst in Bengaluru, India (in), preceding 30 days.",
+    "Salary recommendation withheld. Fewer than five comparable pay observations.",
+    "Outlook uses employer demand as a proxy. Applicant supply and time to hire are unobserved."
+  ],
+  "clarifications": [],
+  "sources": {
+    "5983734064": {
+      "url": "https://www.adzuna.in/details/5983734064",
+      "title": "Data Analyst",
+      "employer": "Smiths Detection",
+      "posted": "2026-12-01",
+      "skills": [
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "SQL"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5989783492": {
+      "url": "https://www.adzuna.in/details/5989783492",
+      "title": "Data Analyst",
+      "employer": "India’s first online school",
+      "posted": "2026-12-04",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5972370915": {
+      "url": "https://www.adzuna.in/details/5972370915",
+      "title": "Data Analyst",
+      "employer": "Gururo",
+      "posted": "2026-11-20",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5982300432": {
+      "url": "https://www.adzuna.in/details/5982300432",
+      "title": "Data Analyst",
+      "employer": "IBM",
+      "posted": "2026-11-29",
+      "skills": [
+        "Business Intelligence"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5982438950": {
+      "url": "https://www.adzuna.in/details/5982438950",
+      "title": "Data Analyst",
+      "employer": "IBM",
+      "posted": "2026-11-29",
+      "skills": [
+        "Business Intelligence"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "6000805227": {
+      "url": "https://www.adzuna.in/details/6000805227",
+      "title": "Data Analyst",
+      "employer": "Kyndryl",
+      "posted": "2026-12-12",
+      "skills": [
+        "Risk Analytics",
+        "Credit Risk",
+        "Data Analytics",
+        "Automation",
+        "SQL",
+        "PL/SQL",
+        "Python",
+        "SAS",
+        "PySpark"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5972408749": {
+      "url": "https://www.adzuna.in/details/5972408749",
+      "title": "Data Analyst",
+      "employer": "Aditi Tech Consulting Private Limited",
+      "posted": "2026-11-20",
+      "skills": [
+        "SAP",
+        "Databricks"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5996767200": {
+      "url": "https://www.adzuna.in/details/5996767200",
+      "title": "Senior Data Analyst",
+      "employer": "Smiths Detection",
+      "posted": "2026-12-10",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "data modelling",
+        "analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5987233012": {
+      "url": "https://www.adzuna.in/details/5987233012",
+      "title": "Sr. Data Analyst",
+      "employer": "Time Hack Consulting",
+      "posted": "2026-12-03",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5988869393": {
+      "url": "https://www.adzuna.in/details/5988869393",
+      "title": "Senior Data Analyst",
+      "employer": "Eurofins GSC IT DC",
+      "posted": "2026-12-04",
+      "skills": [
+        "Data Analytics",
+        "Business Intelligence",
+        "AI",
+        "Application Development",
+        "Intelligent Automation"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5996252513": {
+      "url": "https://www.adzuna.in/details/5996252513",
+      "title": "Data Analyst II",
+      "employer": "MiQ",
+      "posted": "2026-12-09",
+      "skills": [
+        "Data science"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5997996462": {
+      "url": "https://www.adzuna.in/details/5997996462",
+      "title": "Senior Data Analyst",
+      "employer": "Scripbox",
+      "posted": "2026-12-10",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5991319463": {
+      "url": "https://www.adzuna.in/details/5991319463",
+      "title": "Data Analyst- Finance",
+      "employer": "Paytm",
+      "posted": "2026-12-05",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5986177203": {
+      "url": "https://www.adzuna.in/details/5986177203",
+      "title": "(Senior) Data Analyst",
+      "employer": "Euromonitor",
+      "posted": "2026-12-02",
+      "skills": [
+        "data analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5970531286": {
+      "url": "https://www.adzuna.in/details/5970531286",
+      "title": "Senior Data Analyst",
+      "employer": "Noora Health",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5994548741": {
+      "url": "https://www.adzuna.in/details/5994548741",
+      "title": "Senior Data Analyst",
+      "employer": "7-Eleven Global Solution Center – India",
+      "posted": "2026-12-08",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5973111570": {
+      "url": "https://www.adzuna.in/details/5973111570",
+      "title": "AI Data Analyst",
+      "employer": "Rockwell Automation",
+      "posted": "2026-11-20",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5990723811": {
+      "url": "https://www.adzuna.in/details/5990723811",
+      "title": "Senior Data Analyst",
+      "employer": "Epsilon",
+      "posted": "2026-12-05",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5987462482": {
+      "url": "https://www.adzuna.in/details/5987462482",
+      "title": "Senior Data Analyst",
+      "employer": "Target",
+      "posted": "2026-12-03",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5964494066": {
+      "url": "https://www.adzuna.in/details/5964494066",
+      "title": "Clinical Data Analyst",
+      "employer": "HyrHub",
+      "posted": "2026-11-13",
+      "skills": [
+        "Clinical Data Analysis",
+        "Clinical/R&D Analytics",
+        "Data Analysis",
+        "Business Analysis"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5983333533": {
+      "url": "https://www.adzuna.in/details/5983333533",
+      "title": "DATA ANALYST L3",
+      "employer": "Wipro",
+      "posted": "2026-11-30",
+      "skills": [
+        "data warehouses",
+        "database",
+        "data integration",
+        "modelling"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "6000805333": {
+      "url": "https://www.adzuna.in/details/6000805333",
+      "title": "Clinical Data Analyst II",
+      "employer": "Labcorp",
+      "posted": "2026-12-12",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5975254354": {
+      "url": "https://www.adzuna.in/details/5975254354",
+      "title": "Blockchain Reference Data Analyst",
+      "employer": "Lukka",
+      "posted": "2026-11-22",
+      "skills": [
+        "blockchain research",
+        "data analysis",
+        "Data Science",
+        "automation"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5963084588": {
+      "url": "https://www.adzuna.in/details/5963084588",
+      "title": "Senior Clinical Data Analyst",
+      "employer": "HyrHub",
+      "posted": "2026-11-12",
+      "skills": [
+        "Clinical Data Analysis",
+        "Clinical/R&D Analytics",
+        "Data Analysis",
+        "Business Analysis"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5964782207": {
+      "url": "https://www.adzuna.in/details/5964782207",
+      "title": "Finance and Strategy Data Analyst",
+      "employer": "Stripe",
+      "posted": "2026-11-13",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5963463980": {
+      "url": "https://www.adzuna.in/details/5963463980",
+      "title": "Data Analyst -Technical Lead",
+      "employer": "RGBSI",
+      "posted": "2026-11-12",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5988869388": {
+      "url": "https://www.adzuna.in/details/5988869388",
+      "title": "BI/Data Analyst - Power Platform",
+      "employer": "Eurofins GSC IT DC",
+      "posted": "2026-12-04",
+      "skills": [
+        "Data Analytics",
+        "Business Intelligence",
+        "AI",
+        "Application Development",
+        "Intelligent Automation"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5993508417": {
+      "url": "https://www.adzuna.in/details/5993508417",
+      "title": "Data Analyst-IDI-CSR COE",
+      "employer": "Sattva Consulting",
+      "posted": "2026-12-07",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5967974292": {
+      "url": "https://www.adzuna.in/details/5967974292",
+      "title": "Business Analyst Data Analyst JobID JC0015828",
+      "employer": "WLEN WorldJobs LLP",
+      "posted": "2026-11-16",
+      "skills": [
+        "Azure cloud technologies"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5996926719": {
+      "url": "https://www.adzuna.in/details/5996926719",
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "employer": "Schneider Electric",
+      "posted": "2026-12-10",
+      "skills": [
+        "Portfolio Governance",
+        "Process Compliance",
+        "Reporting & Analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5993596793": {
+      "url": "https://www.adzuna.in/details/5993596793",
+      "title": "Data Operation Analyst",
+      "employer": "Acme Services Private Limited",
+      "posted": "2026-12-08",
+      "skills": [
+        "Python",
+        "SQL",
+        "ETL/ELT",
+        "data extraction",
+        "transformation",
+        "loading",
+        "data cleansing",
+        "validation",
+        "quality checks"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": true
+    },
+    "5972595057": {
+      "url": "https://www.adzuna.in/details/5972595057",
+      "title": "Data Analyst and Auditor Support - Environment Health and Safety",
+      "employer": "3M",
+      "posted": "2026-11-20",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5970562569": {
+      "url": "https://www.adzuna.in/details/5970562569",
+      "title": "Data Science Analyst",
+      "employer": "eBay",
+      "posted": "2026-11-18",
+      "skills": [],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5987835937": {
+      "url": "https://www.adzuna.in/details/5987835937",
+      "title": "Data Management Analyst",
+      "employer": "Weekday AI",
+      "posted": "2026-12-03",
+      "skills": [
+        "data quality",
+        "governance",
+        "reporting",
+        "analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5986479610": {
+      "url": "https://www.adzuna.in/details/5986479610",
+      "title": "Data Visualization - Analyst",
+      "employer": "JPMorganChase",
+      "posted": "2026-12-02",
+      "skills": [
+        "Data Visualization",
+        "data modeling",
+        "conversational analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5989786317": {
+      "url": "https://www.adzuna.in/details/5989786317",
+      "title": "Data Management Analyst",
+      "employer": "Weekday",
+      "posted": "2026-12-04",
+      "skills": [
+        "data quality",
+        "governance",
+        "reporting",
+        "analytics"
+      ],
+      "pay_excerpt": "₹12,00,000 - ₹18,00,000 a year",
+      "annual_midpoint": 1500000.0,
+      "provider_marks_disclosed_pay": false
+    },
+    "5993356835": {
+      "url": "https://www.adzuna.in/details/5993356835",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "employer": "Euromonitor",
+      "posted": "2026-12-07",
+      "skills": [
+        "data analytics",
+        "research"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5996255177": {
+      "url": "https://www.adzuna.in/details/5996255177",
+      "title": "Salesforce Data & Reporting Analyst",
+      "employer": "Cushman & Wakefield",
+      "posted": "2026-12-09",
+      "skills": [
+        "Salesforce",
+        "data",
+        "reporting",
+        "analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5988271203": {
+      "url": "https://www.adzuna.in/details/5988271203",
+      "title": "Senior Data Governance Analyst",
+      "employer": "Finastra Technology",
+      "posted": "2026-12-03",
+      "skills": [
+        "Data Governance"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5984919007": {
+      "url": "https://www.adzuna.in/details/5984919007",
+      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+      "employer": "State Street",
+      "posted": "2026-12-01",
+      "skills": [
+        "BI/reporting tools",
+        "data warehousing"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5985833675": {
+      "url": "https://www.adzuna.in/details/5985833675",
+      "title": "Data Science Analyst - Cigna Healthcare",
+      "employer": "The Cigna Group",
+      "posted": "2026-12-02",
+      "skills": [
+        "descriptive",
+        "predictive",
+        "AI-enabled analytics"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    },
+    "5965395340": {
+      "url": "https://www.adzuna.in/details/5965395340",
+      "title": "Sr. Data Research Analyst II",
+      "employer": "RELX INC",
+      "posted": "2026-11-14",
+      "skills": [
+        "Data Discovery",
+        "Enrichment",
+        "AI",
+        "data science"
+      ],
+      "pay_excerpt": null,
+      "annual_midpoint": null,
+      "provider_marks_disclosed_pay": false
+    }
+  }
+}
