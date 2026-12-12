@@ -1,0 +1,10 @@
+[project]
+name = "talent-market-scout"
+version = "0.1.0"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "langgraph>=1,<2",
+    "langchain>=1,<2",
+    "langchain-google-genai>=4,<5",
+    "pydantic>=2.10,<3",
+]

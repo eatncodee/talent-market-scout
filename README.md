@@ -1,0 +1,50 @@
+# Talent Market Scout
+
+Turn a hiring request into a short market brief backed by Adzuna job listings. The CLI asks for clarification when needed, searches the agreed market, and saves a Markdown brief and its supporting JSON.
+
+## Run locally
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), get a [Gemini key](https://aistudio.google.com/api-keys) and register an [Adzuna application](https://developer.adzuna.com/). From the repository root, run:
+
+```sh
+uv sync --locked --python 3.11
+cp -n .env.example .env
+```
+
+Set the three credentials in `.env`. The default model is `gemini-3.1-flash-lite`. Commands below read that file for the lifetime of the process.
+
+```sh
+uv run --env-file .env python -m scout "Data Analyst, Bengaluru, India" --out samples/clear
+uv run --env-file .env python -m scout "Engineer, Texas" --out samples/ambiguous
+```
+
+For the second example, answer with the discipline and geographic scope you want to study. Omit `--out` to create a fresh directory under `runs/`. The CLI prints the brief and writes `brief.md` and `brief.json`. Choose a new output directory for each run.
+
+## Reading a brief
+
+The reported volume is the number of relevant, distinct Adzuna IDs in the retrieved pages. Each JSON insight lists its supporting IDs. Look them up in `sources` for the listing link, employer, observed skill wording, and any salary calculation. The search date, queries, exclusions, and clarification exchange appear in the run notes or clarification history.
+
+The target is 30 relevant postings. Each search reads one page of up to 50 results. A thin sample triggers up to two more searches for the same market. A failed first fetch exits with an error. A later failed fetch produces a partial brief from the available evidence. Isolated malformed listings are counted and skipped.
+
+**Salary.** A provider-identified advertised salary counts toward disclosure. A comparable salary also needs an identifiable amount, currency and period in the listing text. Python takes the midpoint of each eligible range, then computes the median and inclusive quartiles over all midpoints. Hourly figures use 2,080 hours per year. Monthly figures use 12 months. Five comparable postings are required for a proposed salary band. Unsupported formats and currencies reduce coverage.
+
+**Confidence.** High requires 20 supporting ads, medium requires five. For the pay comparison, at least 50% or 20% of the sample must also have comparable pay, respectively. For recency, the coverage check uses dated ads. Lower support or coverage earns low confidence. These are reporting thresholds for the observed sample.
+
+**Hiring outlook.** Ten distinct employers and 15 recent ads trigger “Hard to fill”. Four employers or five recent ads trigger “Competitive”. Below both thresholds, the outlook is “Favourable” if at least five ads and two employers were observed. Thinner evidence gets a provisional “Competitive” label with the uncertainty stated. The thresholds are heuristics. The feed supplies no applicant counts.
+
+## Verification
+
+```sh
+uv run --locked python -m unittest discover -s tests -v
+```
+
+Tests use local substitute model and tool responses while running the actual StateGraph, interrupt, resume command, checkpointer, and CLI renderer. Live runs require provider access. Provider limits, geographic coverage and posting contents can change.
+
+## Known limitations
+
+- An in-memory checkpoint supports interactive resume while the process is running. Closing the terminal ends the session.
+- Each live run retrieves at most 150 raw results. Analysis can accept larger inputs and the tests exercise 201 postings. Search ranking and Adzuna coverage influence every finding.
+- Descriptions are snippets. Relevant skills and salary units can be absent. The pay parser recognises a limited set of explicit formats. Different Adzuna IDs can still describe one vacancy.
+- A posting indicates employer demand. It gives little direct evidence about the available talent pool or time to hire.
+
+[Architecture and decisions](WRITEUP.md) · [Adzuna search documentation](https://developer.adzuna.com/docs/search)
