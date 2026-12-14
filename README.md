@@ -2,7 +2,7 @@
 
 Turn a hiring request into a market brief backed by live Adzuna postings. The agent pauses when the role or market is ambiguous, resumes on the same run, and exports a Markdown brief and supporting JSON.
 
-**Reviewer shortcuts:** [Run the browser demo](#browser-demo) · [Architecture write-up](WRITEUP.md) · [Test results and screenshots](docs/TESTING.md)
+**Reviewer shortcuts:** [Open the live demo](https://talent-market-scout-eta.vercel.app) · [Run locally](#browser-demo) · [Architecture write-up](WRITEUP.md) · [Test results and screenshots](docs/TESTING.md)
 
 | Recorded sample | What it demonstrates | Output |
 | --- | --- | --- |

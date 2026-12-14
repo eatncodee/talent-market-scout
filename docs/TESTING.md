@@ -48,3 +48,7 @@ uv run --locked python -m unittest discover -s tests -q
 ```
 
 All 14 tests passed. These use controlled model and provider responses to check graph routing, same-thread resume, the retry cap, irrelevant results, first-fetch and partial-result failures, pay thresholds, and CLI exports. The live runs check the actual providers and browser interaction; the automated tests make specific edge cases repeatable.
+
+## Hosted smoke test
+
+The [production Vercel link](https://talent-market-scout-eta.vercel.app) opened without an account or cookies. Separate anonymous HTTPS requests verified that Texas paused for the engineering discipline, then resumed to a brief with 47 relevant ads across 25 named employers. A repeat submission of the consumed ticket was rejected. Bengaluru went directly to a brief with 42 relevant ads across 37 named employers and one comparable pay observation. The local suite, including three hosted-workflow tests, passed all 17 tests.
