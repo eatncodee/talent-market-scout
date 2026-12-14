@@ -31,14 +31,19 @@ class ModelError(Exception):
     pass
 
 
-def checked_call(call):
+def checked_call(call, messages, stage):
     # One correction attempt for invalid output. Provider outages end the run.
     for attempt in range(2):
         try:
             return call()
         except (ValueError, TypeError, KeyError, OutputParserException) as error:
             if attempt:
-                raise ModelError("The model returned invalid structured data twice.") from error
+                raise ModelError(f"Gemini could not complete {stage}. Please retry your search.") from error
+            detail = str(error)[:700]
+            if isinstance(error, OutputParserException):
+                detail = "Return valid structured output matching the requested schema."
+            instruction = messages[0][1]
+            messages[0] = ("system", f"{instruction}\nCorrect this validation error from the previous attempt: {detail}")
         except Exception as error:
             raise ModelError(f"Model request failed ({type(error).__name__}).") from None
 
@@ -53,10 +58,10 @@ def build_graph(model, jobs_tool=search_jobs):
             "Resolve the market from the request and subsequent answers. Ask 1-3 targeted questions "
             "only when role or intended geography is ambiguous. Engineer alone needs a discipline. "
             "A clear role and city are sufficient. Accept explicit statewide scope. Preserve all "
-            "seniority and work arrangement requirements. Default to the country's currency.",
+            "seniority and work arrangement requirements. Use a lowercase two-letter country code and uppercase three-letter currency code. When asking questions, use empty strings for unresolved fields and an empty list for unspecified constraints.",
             {"request": state["request"], "answers": [a.model_dump() for a in state["answers"]]},
         )
-        return {"intake": checked_call(lambda: Intake.model_validate(intake_model.invoke(messages)))}
+        return {"intake": checked_call(lambda: Intake.model_validate(intake_model.invoke(messages)), messages, "request intake")}
 
     def route_intake(state):
         if not state["intake"].questions:
@@ -90,7 +95,7 @@ def build_graph(model, jobs_tool=search_jobs):
             return query
 
         try:
-            return {"query": checked_call(select_query)}
+            return {"query": checked_call(select_query, messages, "search planning")}
         except ModelError as error:
             return {"error": str(error), "notes": [*state["notes"], f"Search planning stopped. {error}"]}
 
@@ -126,10 +131,10 @@ def build_graph(model, jobs_tool=search_jobs):
             def read_group():
                 batch = Batch.model_validate(reader.invoke(messages)).postings
                 if sorted(r.id for r in batch) != sorted(job.id for job in group):
-                    raise ValueError("Missing or duplicate posting IDs")
+                    raise ValueError(f"Return exactly these IDs once each: {[job.id for job in group]}")
                 return batch
 
-            for reading in checked_call(read_group):
+            for reading in checked_call(read_group, messages, "posting analysis"):
                 job = state["postings"][reading.id]
                 source = f"{job.title} {job.snippet}"
                 reading.skills = [skill.strip() for skill in reading.skills if skill.strip() and

@@ -50,3 +50,7 @@ Tests use local substitute model and tool responses while running the actual Sta
 - A posting indicates employer demand. It gives little direct evidence about the available talent pool or time to hire.
 
 [Architecture and decisions](WRITEUP.md) · [Adzuna search documentation](https://developer.adzuna.com/docs/search)
+
+## Local browser UI
+
+Run `uv run --locked --env-file .env python -m scout.web` and open <http://127.0.0.1:8765>. Enter a hiring request, answer any clarification, and download the resulting brief as Markdown or JSON. This single-user server keeps paused searches in memory. Restarting it ends those searches.
