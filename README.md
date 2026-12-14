@@ -32,7 +32,7 @@ The target is 30 relevant postings. Each search reads one page of up to 50 resul
 
 **Confidence.** High requires 20 supporting ads, medium requires five. For the pay comparison, at least 50% or 20% of the sample must also have comparable pay, respectively. For recency, the coverage check uses dated ads. Lower support or coverage earns low confidence. These are reporting thresholds for the observed sample.
 
-**Hiring outlook.** Ten distinct employers and 15 recent ads trigger “Hard to fill”. Four employers or five recent ads trigger “Competitive”. Below both thresholds, the outlook is “Favourable” if at least five ads and two employers were observed. Thinner evidence gets a provisional “Competitive” label with the uncertainty stated. The thresholds are heuristics. The feed supplies no applicant counts.
+**Hiring outlook.** Ten distinct employers and 15 recent ads trigger “Hard to fill”. Four employers or five recent ads trigger “Competitive”. Below both thresholds, the outlook is “Favourable” if at least five ads and two employers were observed. Fewer than five relevant ads or fewer than two named employers yields “Insufficient evidence”. Pay coverage is N/A when there are no relevant ads. The thresholds are heuristics. The feed supplies no applicant counts.
 
 ## Verification
 

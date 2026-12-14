@@ -13,7 +13,7 @@ from langchain.tools import tool
 from langgraph.types import Command
 
 from scout import __main__ as cli
-from scout.brief import annual_pay
+from scout.brief import annual_pay, markdown
 from scout.graph import ModelError, build_graph, initial_state
 from scout.jobs import Page, Posting, SearchError, parse_page, search_jobs
 from scout.models import Batch, Intake, Query, Reading
@@ -95,6 +95,7 @@ class GraphTests(unittest.TestCase):
         self.assertEqual(len(self.calls), 3)
         self.assertEqual(brief.clarifications[0].answer, "Data analysis in Austin")
         self.assertEqual(set(brief.sources), {"1", "2"})
+        self.assertEqual(brief.outlook, "Insufficient evidence")
         self.assertEqual(self.model.batch_sizes, [1, 1])
         self.assertIsNone(brief.annual_salary_band)
 
@@ -141,6 +142,11 @@ class GraphTests(unittest.TestCase):
         self.assertEqual(len(self.calls), 3)
         self.assertEqual(brief.sources, {})
         self.assertIsNone(brief.annual_salary_band)
+        self.assertEqual(brief.model_dump(mode="json")["outlook"], "Insufficient evidence")
+        self.assertTrue(all(item.confidence == "Low" for item in brief.insights))
+        self.assertIn("Sample fell below the target of 30.", brief.run_notes)
+        self.assertIn("Pay coverage: N/A (no relevant ads).", markdown(brief))
+        self.assertIn("Hiring outlook — Insufficient evidence", markdown(brief))
 
     def test_invalid_model_ids_get_one_retry(self):
         self.pages = [[posting(1)]]

@@ -73,7 +73,7 @@ class MarketBrief(BaseModel):
     annual_salary_band: tuple[int, int] | None
     currency: str
     top_skills: list[str]
-    outlook: Literal["Favourable", "Competitive", "Hard to fill"]
+    outlook: Literal["Favourable", "Competitive", "Hard to fill", "Insufficient evidence"]
     outlook_reason: str
     run_notes: list[str]
     clarifications: list[Answer]

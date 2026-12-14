@@ -115,8 +115,9 @@ def make_brief(state: State, target: int) -> MarketBrief:
     ordered = sorted(skills, key=lambda skill: (-len(skills[skill]), skill.casefold()))[:5]
     for name in ordered:
         insights.append(insight(f"{name} appeared in {len(skills[name])} of {n} ads.", skills[name]))
-    share = f"{len(disclosed) / n:.0%}" if n else "undefined"
-    insights.append(insight(f"{len(disclosed)} of {n} ads disclosed pay ({share}).", disclosed))
+    pay_coverage = (f"{len(disclosed)} of {n} ads disclosed pay ({len(disclosed) / n:.0%})."
+                    if n else "Pay coverage: N/A (no relevant ads).")
+    insights.append(insight(pay_coverage, disclosed))
     band = None
     caveat = salary_caveat(sources)
     if pay:
@@ -132,7 +133,7 @@ def make_brief(state: State, target: int) -> MarketBrief:
     if caveat:
         notes.append(caveat)
     if n < 5 or len(employers) < 2:
-        outlook, reason = "Competitive", "Provisional planning assumption. Too little independent evidence to rate competition."
+        outlook, reason = "Insufficient evidence", "Too little independent evidence to rate competition."
     elif len(employers) >= 10 and len(recent) >= 15:
         outlook, reason = "Hard to fill", f"{len(employers)} observed employers and {len(recent)} recent ads suggest hiring pressure."
     elif len(employers) >= 4 or len(recent) >= 5:
