@@ -48,7 +48,12 @@ def checked_call(call, messages, stage):
             raise ModelError(f"Model request failed ({type(error).__name__}).") from None
 
 
-def build_graph(model, jobs_tool=search_jobs):
+def memory_checkpointer():
+    serializer = JsonPlusSerializer(allowed_msgpack_modules=[Answer, Intake, Posting, Query, Reading, MarketBrief])
+    return InMemorySaver(serde=serializer)
+
+
+def build_graph(model, jobs_tool=search_jobs, *, checkpointer=None):
     intake_model = model.with_structured_output(Intake)
     search_model = model.bind_tools([jobs_tool], tool_choice=jobs_tool.name)
     reader = model.with_structured_output(Batch)
@@ -165,5 +170,4 @@ def build_graph(model, jobs_tool=search_jobs):
     graph.add_conditional_edges("fetch", lambda s: after_search_step(s, "analyse"), ["brief", END, "analyse"])
     graph.add_conditional_edges("analyse", enough, ["brief", "plan"])
     graph.add_edge("brief", END)
-    serializer = JsonPlusSerializer(allowed_msgpack_modules=[Answer, Intake, Posting, Query, Reading, MarketBrief])
-    return graph.compile(checkpointer=InMemorySaver(serde=serializer))
+    return graph.compile(checkpointer=memory_checkpointer() if checkpointer is None else checkpointer)

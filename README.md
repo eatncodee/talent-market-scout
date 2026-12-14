@@ -66,3 +66,9 @@ Tests use local substitute model and tool responses while running the actual Sta
 - A posting indicates employer demand. It gives little direct evidence about the available talent pool or time to hire.
 
 [Architecture and decisions](WRITEUP.md) · [Adzuna search documentation](https://developer.adzuna.com/docs/search)
+
+## Hosting on Vercel
+
+The Vercel endpoint uses the same LangGraph workflow as the local demo. Keep `GEMINI_API_KEY`, `ADZUNA_APP_ID`, and `ADZUNA_APP_KEY` in server-side Production environment variables. Enable the Vercel system environment variables and connect an Upstash Redis instance that supplies `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` (the Vercel integration aliases `KV_REST_API_URL` and `KV_REST_API_TOKEN` also work).
+
+Paused runs expire after 30 minutes. A clarification ticket is single-use. The hosted demo limits requests to 12 per client per hour and 60 total per 24-hour window, counting start and resume requests. If storage is unavailable the demo refuses new live requests rather than bypassing those limits. Local CLI and browser setup do not require Redis.
