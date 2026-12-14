@@ -1,6 +1,13 @@
 # Talent Market Scout
 
-Turn a hiring request into a short market brief backed by Adzuna job listings. The CLI asks for clarification when needed, searches the agreed market, and saves a Markdown brief and its supporting JSON.
+Turn a hiring request into a market brief backed by live Adzuna postings. The agent pauses when the role or market is ambiguous, resumes on the same run, and exports a Markdown brief and supporting JSON.
+
+**Reviewer shortcuts:** [Run the browser demo](#browser-demo) · [Architecture write-up](WRITEUP.md) · [Test results and screenshots](docs/TESTING.md)
+
+| Recorded sample | What it demonstrates | Output |
+| --- | --- | --- |
+| Data Analyst, Bengaluru | A clear request goes directly to search | [Markdown](samples/clear/brief.md) · [JSON](samples/clear/brief.json) |
+| Engineer, Texas | The graph asks for a discipline, then resumes with the answer | [Markdown](samples/ambiguous/brief.md) · [JSON](samples/ambiguous/brief.json) |
 
 ## Run locally
 
@@ -13,14 +20,23 @@ cp -n .env.example .env
 
 Set the three credentials in `.env`. The default model is `gemini-3.1-flash-lite`. Commands below read that file for the lifetime of the process.
 
+### Browser demo
+
 ```sh
-uv run --env-file .env python -m scout "Data Analyst, Bengaluru, India"
-uv run --env-file .env python -m scout "Engineer, Texas"
+uv run --locked --env-file .env python -m scout.web
+```
+
+Open <http://127.0.0.1:8765>. Start with **Engineer, Texas**, then answer **Civil engineer roles across Texas, statewide** to see the pause and resume. Try **Data Analyst, Bengaluru** for the direct path. The browser can download both brief formats. Restarting the server clears paused runs.
+
+### Command line
+
+```sh
+uv run --locked --env-file .env python -m scout "Data Analyst, Bengaluru, India"
+uv run --locked --env-file .env python -m scout "Engineer, Texas"
 ```
 
 For the second example, answer with the discipline and geographic scope you want to study. Each run gets a fresh directory under `runs/`. The CLI prints the brief and writes `brief.md` and `brief.json`. Choose a new output directory for each run.
 
-The repository includes live samples for [Data Analyst, Bengaluru](samples/clear/brief.md) and [Engineer, Texas](samples/ambiguous/brief.md).
 
 ## Reading a brief
 
@@ -50,7 +66,3 @@ Tests use local substitute model and tool responses while running the actual Sta
 - A posting indicates employer demand. It gives little direct evidence about the available talent pool or time to hire.
 
 [Architecture and decisions](WRITEUP.md) · [Adzuna search documentation](https://developer.adzuna.com/docs/search)
-
-## Local browser UI
-
-Run `uv run --locked --env-file .env python -m scout.web` and open <http://127.0.0.1:8765>. Enter a hiring request, answer any clarification, and download the resulting brief as Markdown or JSON. This single-user server keeps paused searches in memory. Restarting it ends those searches.
