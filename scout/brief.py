@@ -133,7 +133,14 @@ def make_brief(state: State, target: int) -> MarketBrief:
     if caveat:
         notes.append(caveat)
     if n < 5 or len(employers) < 2:
-        outlook, reason = "Insufficient evidence", "Too little independent evidence to rate competition."
+        outlook = "Competitive"
+        if not n:
+            limitation = "no relevant ads"
+        elif n < 5:
+            limitation = "fewer than five relevant ads"
+        else:
+            limitation = "fewer than two named employers"
+        reason = f"Low confidence. This is a planning assumption because the sample contains {limitation}."
     elif len(employers) >= 10 and len(recent) >= 15:
         outlook, reason = "Hard to fill", f"{len(employers)} observed employers and {len(recent)} recent ads suggest hiring pressure."
     elif len(employers) >= 4 or len(recent) >= 5:

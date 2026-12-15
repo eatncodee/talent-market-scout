@@ -16,7 +16,7 @@ from scout import __main__ as cli
 from scout.brief import annual_pay, markdown
 from scout.graph import ModelError, build_graph, initial_state
 from scout.jobs import Page, Posting, SearchError, parse_page, search_jobs
-from scout.models import Batch, Intake, Query, Reading
+from scout.models import Batch, Intake, MarketBrief, Query, Reading
 
 
 def posting(i, snippet="Postgres and PostgreSQL. SQL. USD 40–50/hour."):
@@ -75,6 +75,32 @@ class GraphTests(unittest.TestCase):
     def run_request(self, request="Data Analyst, Austin"):
         return self.graph.invoke(initial_state(request), self.config)
 
+    def test_outlook_schema_matches_the_three_allowed_labels(self):
+        outlook = MarketBrief.model_json_schema()["properties"]["outlook"]
+        self.assertCountEqual(outlook["enum"], ["Favourable", "Competitive", "Hard to fill"])
+
+    def test_outlook_thresholds_with_enough_evidence(self):
+        for employers, recent, expected in [
+            (2, 4, "Favourable"),
+            (4, 4, "Competitive"),
+            (2, 5, "Competitive"),
+            (10, 14, "Competitive"),
+            (9, 15, "Competitive"),
+            (10, 15, "Hard to fill"),
+        ]:
+            with self.subTest(employers=employers, recent=recent):
+                jobs = [posting(i) for i in range(30)]
+                for i, job in enumerate(jobs):
+                    job.company = f"Company {i % employers}"
+                    if i >= recent:
+                        job.created = datetime(2020, 1, 1, tzinfo=timezone.utc)
+                self.model.searches = 0
+                self.pages = [jobs]
+                config = {"configurable": {"thread_id": f"{employers}-{recent}"}}
+                brief = self.graph.invoke(initial_state("Data Analyst, Austin"), config)["brief"]
+                self.assertEqual(brief.outlook, expected)
+                self.assertNotIn("Low confidence", brief.outlook_reason)
+
     def test_clear_request_batches_and_merges_all_postings(self):
         self.pages = [[posting(i) for i in range(201)]]
         brief = self.run_request()["brief"]
@@ -95,7 +121,8 @@ class GraphTests(unittest.TestCase):
         self.assertEqual(len(self.calls), 3)
         self.assertEqual(brief.clarifications[0].answer, "Data analysis in Austin")
         self.assertEqual(set(brief.sources), {"1", "2"})
-        self.assertEqual(brief.outlook, "Insufficient evidence")
+        self.assertEqual(brief.outlook, "Competitive")
+        self.assertIn("fewer than five relevant ads", brief.outlook_reason)
         self.assertEqual(self.model.batch_sizes, [1, 1])
         self.assertIsNone(brief.annual_salary_band)
 
@@ -115,6 +142,8 @@ class GraphTests(unittest.TestCase):
         brief = self.run_request()["brief"]
         self.assertTrue(any("Median annual pay" in insight.finding for insight in brief.insights))
         self.assertIsNone(brief.annual_salary_band)
+        self.assertEqual(brief.outlook, "Competitive")
+        self.assertIn("fewer than two named employers", brief.outlook_reason)
         self.assertTrue(any("two named employers" in note for note in brief.run_notes))
 
     def test_vague_answers_stop_before_fetch(self):
@@ -142,11 +171,13 @@ class GraphTests(unittest.TestCase):
         self.assertEqual(len(self.calls), 3)
         self.assertEqual(brief.sources, {})
         self.assertIsNone(brief.annual_salary_band)
-        self.assertEqual(brief.model_dump(mode="json")["outlook"], "Insufficient evidence")
+        self.assertEqual(brief.model_dump(mode="json")["outlook"], "Competitive")
+        self.assertIn("no relevant ads", brief.outlook_reason)
         self.assertTrue(all(item.confidence == "Low" for item in brief.insights))
         self.assertIn("Sample fell below the target of 30.", brief.run_notes)
         self.assertIn("Pay coverage: N/A (no relevant ads).", markdown(brief))
-        self.assertIn("Hiring outlook — Insufficient evidence", markdown(brief))
+        self.assertIn(f"Hiring outlook — Competitive.** {brief.outlook_reason}", markdown(brief))
+        self.assertIn("Low confidence", brief.outlook_reason)
 
     def test_invalid_model_ids_get_one_retry(self):
         self.pages = [[posting(1)]]
